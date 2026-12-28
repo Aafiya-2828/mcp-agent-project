@@ -1,0 +1,15 @@
+{"question": "What is the RAG chunk size in my notes?", "tool": "search_notes", "expect": "500"}
+{"question": "What is the RAG overlap in my notes?", "tool": "search_notes", "expect": "50"}
+{"question": "How many top chunks do my notes say I fetch?", "tool": "search_notes", "expect": "4"}
+{"question": "According to my notes, what do embeddings turn text into?", "tool": "search_notes", "expect": "vector"}
+{"question": "Which practice database is in my notes?", "tool": "search_notes", "expect": "SQLite"}
+{"question": "What does MCP stand for in my notes?", "tool": "search_notes", "expect": "Model Context Protocol"}
+{"question": "According to my notes, after how many steps does my agent stop?", "tool": "search_notes", "expect": "5"}
+{"question": "What is my virtual environment folder called in my notes?", "tool": "search_notes", "expect": ".venv"}
+{"question": "According to my notes, which file stores my API key?", "tool": "search_notes", "expect": ".env"}
+{"question": "According to my notes, how many lines can the notes tool return at most?", "tool": "search_notes", "expect": "15"}
+{"question": "Read the README of pallets/flask. What kind of web application framework is Flask?", "tool": "read_github_file", "expect": "WSGI"}
+{"question": "Read the README of psf/requests. What kind of requests does it send?", "tool": "read_github_file", "expect": "HTTP"}
+{"question": "Read the README of rasbt/LLMs-from-scratch. Who wrote the book?", "tool": "read_github_file", "expect": "Raschka"}
+{"question": "Read the README of django/django. Which programming language is Django for?", "tool": "read_github_file", "expect": "Python"}
+{"question": "Read the README of pytorch/pytorch. What does it call its GPU-ready arrays?", "tool": "read_github_file", "expect": "Tensor"}
